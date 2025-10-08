@@ -232,5 +232,6 @@ MIT © 2024
 ---
 
 **Создано с ❤️ используя Llama 3.3 70B Instruct Turbo**
-#   D a t a c r a f t  
+#   D a t a c r a f t 
+ 
  
